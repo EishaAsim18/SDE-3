@@ -1,0 +1,111 @@
+body 
+{
+  background: #f6f7f8;
+  color: #202124;
+}
+
+.navbar-brand 
+{
+  font-weight: 600;
+}
+
+.container
+{
+  max-width: 1050px;
+}
+
+.table-responsive,
+.form-box,
+.empty-state 
+{
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 5px;
+}
+
+.table 
+{
+  margin-bottom: 0;
+}
+
+.form-box 
+{
+  max-width: 650px;
+  margin: auto;
+  padding: 24px;
+}
+
+.form-label 
+{
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.empty-state {
+  padding: 50px 20px;
+  text-align: center;
+  color: #6c757d;
+}
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 5px;
+  padding: 28px;
+}
+
+@media (max-width: 600px) 
+{
+  .navbar-brand 
+  {
+    font-size: 14px !important;
+  }
+
+  h2 
+  {
+    font-size: 22px;
+  }
+
+  .table thead 
+  {
+    display: none;
+  }
+
+  .table,
+  .table tbody,
+  .table tr,
+  .table td 
+  {
+    display: block;
+    width: 100%;
+  }
+
+  .table tr 
+  {
+    border-bottom: 8px solid #f6f7f8;
+  }
+
+  .table td 
+  {
+    border: 0;
+    border-bottom: 1px solid #eee;
+    text-align: right;
+  }
+
+  .table td::before 
+  {
+    content: attr(data-label);
+    float: left;
+    font-weight: 600;
+  }
+}
